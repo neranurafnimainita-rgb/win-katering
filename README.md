@@ -1,4 +1,4 @@
-#  Katering — Sistem Informasi Penjualan (CodeIgniter 4)
+#  Win Katering — Sistem Informasi Penjualan (CodeIgniter 4)
 
 Aplikasi web untuk tugas PBW2 (framework **CodeIgniter 4.5.8**, tanpa PHP native murni).
 Fitur mengikuti dokumen SRS: use case, activity, class entitas (6 tabel), dan sequence diagram.
