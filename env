@@ -1,0 +1,17 @@
+#--------------------------------------------------------------------
+# WIN KATERING - konfigurasi lingkungan
+# (file ini otomatis dibaca CodeIgniter bila diberi nama ".env")
+#--------------------------------------------------------------------
+CI_ENVIRONMENT = development
+
+# Jalankan dengan:  php spark serve   -> http://localhost:8080/
+# Jika memakai XAMPP (htdocs/win_katering) ganti menjadi:
+#   http://localhost/win_katering/public/
+app.baseURL = 'http://localhost:8080/'
+
+database.default.hostname = localhost
+database.default.database = win_katering
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+database.default.port = 3306
