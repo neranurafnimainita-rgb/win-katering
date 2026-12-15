@@ -1,7 +1,7 @@
 <?= $this->extend('layout/main') ?>
 <?= $this->section('content') ?>
 <div class="top"><div><h1><?= esc($judul) ?></h1><div class="sub">Pelanggan: <?= esc($p['nama_pelanggan']) ?> &middot; Antar <?= tgl_indo($p['tanggal_pengantaran']) ?></div></div>
-    <a class="btn" href="<?= base_url('pesanan/detail/' . $p['id_pesanan']) ?>">Kembali</a></div>
+    <a class="btn" href="<?= base_url('pembayaran') ?>">Kembali</a></div>
 <div class="grid g2">
     <div class="card"><h2>Form Pembayaran</h2>
         <?= form_open('pembayaran/simpan/' . $p['id_pesanan']) ?>

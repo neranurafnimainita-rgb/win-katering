@@ -1,7 +1,7 @@
 <?= $this->extend('layout/main') ?>
 <?= $this->section('content') ?>
 <div class="top no-print"><div><h1>Nota Pembayaran</h1></div>
-    <div class="actions"><button class="btn btn-p" onclick="window.print()">Cetak Nota</button><a class="btn" href="<?= base_url('pesanan/detail/' . $p['id_pesanan']) ?>">Kembali ke Pesanan</a></div></div>
+    <div class="actions"><button class="btn btn-p" onclick="window.print()">Cetak Nota</button><a class="btn" href="<?= base_url('pembayaran') ?>">Kembali ke Pembayaran</a></div></div>
 <div class="card doc">
     <div class="doc-head"><h2>WIN KATERING</h2><p>NOTA PEMBAYARAN</p></div>
     <dl class="kv" style="margin-bottom:16px">

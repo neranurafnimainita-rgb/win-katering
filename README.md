@@ -36,7 +36,7 @@ Login dilakukan di satu halaman: isi username, password, dan pilih peran.
 | Login | Karyawan, Pemilik | `/login` |
 | Menerima Pesanan | Karyawan | Tambah Pesanan Baru (cek ketersediaan menu, tanggal pengantaran) |
 | Mengelola Data Pesanan | Karyawan | Data Pesanan (cari, ubah, hapus, ubah status diproses/diantar/selesai) |
-| Mencatat Pembayaran | Karyawan | Detail Pesanan → Catat Pembayaran (DP / pelunasan, sisa, kembalian) |
+| Mencatat Pembayaran | Karyawan | Mencatat Pembayaran → Bayar (DP / pelunasan, sisa, kembalian); juga lewat Detail Pesanan |
 | Nota (extend dari Mencatat Pembayaran) | Karyawan | Muncul setelah pembayaran dicatat; juga lewat tombol Nota di Riwayat Pembayaran → Cetak Nota |
 | Mengelola Data Menu | Karyawan | Data Menu (tambah, ubah, hapus, cari) |
 | Lihat Laporan | Karyawan | Lihat Laporan (pilih Laporan Penjualan / Laporan Keuangan dan periode) |

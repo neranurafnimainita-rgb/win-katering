@@ -20,8 +20,9 @@ $nav   = static fn (bool $aktif, string $url, string $label) =>
         <nav class="nav">
             <?= $nav($path === '' || $path === 'dashboard', 'dashboard', 'Dashboard') ?>
             <?php if ($role === 'karyawan'): ?>
-                <?= $nav($path === 'pesanan/tambah', 'pesanan/tambah', 'Tambah Pesanan Baru') ?>
-                <?= $nav(($mulai('pesanan') && $path !== 'pesanan/tambah') || $mulai('pembayaran'), 'pesanan', 'Data Pesanan') ?>
+                <?= $nav($path === 'pesanan/tambah', 'pesanan/tambah', 'Terima Pesanan') ?>
+                <?= $nav($mulai('pesanan') && $path !== 'pesanan/tambah', 'pesanan', 'Data Pesanan') ?>
+                <?= $nav($mulai('pembayaran'), 'pembayaran', 'Catat Pembayaran') ?>
                 <?= $nav($mulai('menu'), 'menu', 'Data Menu') ?>
             <?php endif; ?>
             <?= $nav($mulai('laporan'), 'laporan', $role === 'pemilik' ? 'Cetak Laporan' : 'Lihat Laporan') ?>

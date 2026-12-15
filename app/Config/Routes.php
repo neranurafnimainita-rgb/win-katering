@@ -36,6 +36,7 @@ $routes->group('', ['filter' => ['auth', 'role:karyawan']], static function ($ro
     $routes->post('pesanan/hapus/(:num)', 'Pesanan::hapus/$1');
 
     // Melakukan Pembayaran
+    $routes->get('pembayaran', 'Pembayaran::index');
     $routes->get('pembayaran/bayar/(:num)', 'Pembayaran::bayar/$1');
     $routes->post('pembayaran/simpan/(:num)', 'Pembayaran::simpan/$1');
     $routes->get('pembayaran/nota/(:num)', 'Pembayaran::nota/$1');

@@ -6,9 +6,19 @@ use App\Models\DetailPesananModel;
 use App\Models\PembayaranModel;
 use App\Models\PesananModel;
 
-/** Use case: Melakukan Pembayaran (DP dan pelunasan saat pesanan diantar). */
+/** Use case: Mencatat Pembayaran (DP dan pelunasan saat pesanan diantar); Nota adalah extend-nya. */
 class Pembayaran extends BaseController
 {
+    /** Daftar pesanan beserta sisa tagihan; dari sini karyawan memilih pesanan yang akan dibayar. */
+    public function index()
+    {
+        $cari = trim((string) $this->request->getGet('cari'));
+
+        return view('pembayaran/index', [
+            'judul' => 'Mencatat Pembayaran', 'cari' => $cari, 'daftar' => (new PesananModel())->daftar($cari ?: null),
+        ]);
+    }
+
     public function bayar(int $idPesanan)
     {
         $p = (new PesananModel())->lengkap($idPesanan);
